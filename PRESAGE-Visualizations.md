@@ -91,8 +91,6 @@ Dimentions: (X=25,Y=25)
 
 [svg]: https://upload.wikimedia.org/wikipedia/commons/8/82/ADI-stencil.svg "svg" { width:auto; max-width:49%; vertical-align:middle }
 
-[native_u]: http://www.cs.utah.edu/~vinu/research/stencils/presage/gif/native_u.gif "native_u" { width:auto; max-width:39%; vertical-align:middle }
-
 [native_q]: http://www.cs.utah.edu/~vinu/research/stencils/presage/gif/native_q.gif "native_q" { width:auto; max-width:39%; vertical-align:middle }
 
 [native_p]: http://www.cs.utah.edu/~vinu/research/stencils/presage/gif/native_p.gif "native" { width:auto; max-width:39%; vertical-align:middle }
