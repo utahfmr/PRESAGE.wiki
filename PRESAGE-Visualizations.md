@@ -15,8 +15,8 @@ Dimentions: (X=25,Y=25)
 ![](http://www.cs.utah.edu/~vinu/research/stencils/presage/gif/native_v.gif)
 
 
-**Difference between the simulation of Native and Fault Injected Binary **
+**Difference between the simulation of Native and Fault Injected Binary**
 ![](http://www.cs.utah.edu/~vinu/research/stencils/presage/gif/dnf.gif)
 
-**Difference between the simulation of Native and Presage Transformed Binary **
+**Difference between the simulation of Native and Presage Transformed Binary**
 ![](http://www.cs.utah.edu/~vinu/research/stencils/presage/gif/dnp.gif)
