@@ -67,7 +67,9 @@ TimeSteps: 60
 Dimentions: (X=25,Y=25)
 ```
 
-![](http://www.cs.utah.edu/~vinu/research/stencils/presage/gif/native_u.gif)
+![native_u]
+
+[native_u]: (http://www.cs.utah.edu/~vinu/research/stencils/presage/gif/native_u.gif)
 
 **u** ![native_u] **q** ![native_q]  
 **p** ![native_p] **v** ![native_v] 
